@@ -44,3 +44,12 @@
     padding: 7px 10px;
     margin: 10px;
 }
+.addtask .reset{
+    font-size: 18px;
+    padding: 7px 10px;
+    margin: 10px;
+    background-color: #be3434;
+    color: #FFFFFF;
+    border-radius: 5px;
+    cursor: pointer;
+}
