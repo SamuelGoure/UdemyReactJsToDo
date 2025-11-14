@@ -15,8 +15,8 @@ export const TaskList = ( {tasks, setTasks} ) => {
     <section className='tasklist'>
         <ul>
             <div className='header'>
-                <h1>TaskList</h1>
-                <button className='trigger' onClick={() => setShow(!show)}>{ show ? "Hide Tasks" : "Show Tasks"}</button>
+                <h1>Liste des clients</h1>
+                <button className='trigger' onClick={() => setShow(!show)}>{ show ? "Masquer les clients" : "Afficher les clients"}</button>
             </div>
             { show && tasks.map((task) => (
                 <TaskCard key={task.id} task={task} handleDelete={handleDelete} />
@@ -24,4 +24,6 @@ export const TaskList = ( {tasks, setTasks} ) => {
         </ul>
     </section>
   )
+
+
 }

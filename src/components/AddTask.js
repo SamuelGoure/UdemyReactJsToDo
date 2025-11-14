@@ -31,15 +31,15 @@ export const AddTask = ({tasks, setTasks}) => {
   return (
     <section className="addtask">
         <form onSubmit={handleSubmit}>
-            <input onChange={handleChange} type="text" name="task" id="task" placeholder="Task Name" autoComplete="off" value={taskValue} />
+            <input onChange={handleChange} type="text" name="task" id="task" placeholder="Nom du client" autoComplete="off" value={taskValue} />
             <select onChange={(event) => setProgress(event.target.value)} value={progress}>
-                <option value="false">Pending</option>
-                <option value="true">Completed</option>
+                <option value="false">Prospect</option>
+                <option value="true">Client </option>
             </select>
-            <span onClick={handleReset} className="reset">Reset</span>
-            <button type="submit">Add Task</button>
+            <span onClick={handleReset} className="reset">Réinitialiser</span>
+            <button type="submit">Ajouter un client</button>
         </form>
-        <p>{taskValue}</p>
+        {/* <p>{taskValue}</p> */}
     </section>
   )
 }
